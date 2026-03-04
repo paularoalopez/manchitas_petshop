@@ -1,0 +1,255 @@
+<!-- INICIO DE CONTENIDO -->
+<div class="container-fluid">
+  <div id="home" class="row align-items-center hero scroll_section">
+    <div class="col-lg-3 offset-lg-2">
+      <p>Bajada</p>
+      <h1>Bienvenidos a Manchitas</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit... </p>
+    </div>
+  </div>
+  <!-- INICIO DE PRODUCTOS DESTACADOS -->
+  <div id="destacados" class="row my-5 pb-5 mb-5">
+    <div class="col-md-10 offset-md-1">
+
+      <h2 class="mb-3">Productos destacados</h2>
+
+      <div id="productosCarrusel" class="carousel slide">
+
+        <div class="carousel-inner">
+
+          {{#each productosCarrusel}}
+          <div class="carousel-item {{#if @first}}active{{/if}}">
+
+            <div class="row g-4 justify-content-center">
+
+              {{#each this}}
+              <div class="col-md-4">
+                <div class="card h-100 shadow">
+
+                  <img src="{{imagen}}" class="card-img-top">
+
+                  <div class="card-body">
+                    <h5 class="card-title">{{titulo}}</h5>
+                    <p class="card-text">{{descripcion}}</p>
+                    <p><strong>${{precio}}</strong></p>
+                  </div>
+
+                </div>
+              </div>
+              {{/each}}
+
+            </div>
+
+          </div>
+          {{/each}}
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#productosCarrusel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#productosCarrusel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+  <!-- FIN DE PRODUCTOS DESTACADOS -->
+  <!-- FIN DE CONTENIDO -->
+  <!-- CONSEJOS UTILES -->
+
+  <div id="consejos" class="row align-items-stretch my-3 staff py-4 scroll_section">
+    <div class="col-lg-8 offset-lg-2">
+
+      <h2 class="text-center my-4">Consejos Utiles</h2>
+      <div class="row g-4 justify-content-center">
+
+
+        <!-- INICIO MODAL 1 -->
+        <button type="button" class="novedad-btn" data-bs-toggle="modal" data-bs-target="#modalConsejo1">
+
+          <img src="./images/consejos.jpg" alt="Novedades 1">
+          <span>Primera Adopción</span>
+
+        </button>
+
+        <div class="modal fade" id="modalConsejo1" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+
+              <div class="modal-header">
+                <h5 class="modal-title">Primera Adopción</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+
+              <div class="modal-body">
+                <img src="./images/consejos.jpg" class="img-fluid mb-3" alt="Primera Adopción">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <!-- FIN MODAL 1 -->
+        <!-- INICIO MODAL 2 -->
+        <button type="button" class="novedad-btn" data-bs-toggle="modal" data-bs-target="#modalConsejo2">
+
+          <img src="./images/consejos.jpg" alt="Niños y mascotas">
+          <span>Niños y mascotas</span>
+
+        </button>
+
+        <div class="modal fade" id="modalConsejo2" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+
+              <div class="modal-header">
+                <h5 class="modal-title">Niños y mascotas</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+
+              <div class="modal-body">
+                <img src="./images/consejos.jpg" class="img-fluid mb-3" alt="Niños y mascotas">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <!-- FIN MODAL 2 -->
+        <!-- INICIO MODAL 3 -->
+        <button type="button" class="novedad-btn" data-bs-toggle="modal" data-bs-target="#modalConsejo3">
+
+          <img src="./images/consejos.jpg" alt="Cuando cambiar balanceado">
+          <span>Cuando cambiar balanceado</span>
+
+        </button>
+
+        <div class="modal fade" id="modalConsejo3" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+
+              <div class="modal-header">
+                <h5 class="modal-title">Cuando cambiar balanceado</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+
+              <div class="modal-body">
+                <img src="./images/consejos.jpg" class="img-fluid mb-3" alt="Cuando cambiar balanceado">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <!-- FIN MODAL 3 -->
+        <!-- INICIO MODAL 4 -->
+        <button type="button" class="novedad-btn" data-bs-toggle="modal" data-bs-target="#modalConsejo4">
+
+          <img src="./images/consejos.jpg" alt="Gatos y aseo">
+          <span>Gatos y aseo</span>
+
+        </button>
+
+        <div class="modal fade" id="modalConsejo4" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+
+              <div class="modal-header">
+                <h5 class="modal-title">Gatos y aseo</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+
+              <div class="modal-body">
+                <img src="./images/consejos.jpg" class="img-fluid mb-3" alt="Gatos y aseo">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga culpa dolore eius. Distinctio unde
+                  rerum explicabo sit hic id ea, ad beatae nesciunt illum fugit a nulla illo itaque delectus. </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <!-- FIN MODAL 4 -->
+
+
+      </div>
+    </div>
+  </div>
+  <!-- FIN DE CONSEJOS UTILES -->
+  <!-- INICIO DE VISITANOS -->
+  <div id="conocenos" class="row py-4 scroll_section">
+    <div class="col-md-4 offset-md-2">
+      <h2>Visitanos</h2>
+      <div class="mapa">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.21923322086!2d-58.420107599999994!3d-34.5986174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca62d4cf1563%3A0x686de505d84c67e6!2sAv.%20Medrano%20951%2C%20C1179AAQ%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1764365909688!5m2!1ses!2sar"></iframe>
+
+      </div>
+    </div>
+    <!-- FIN DE VISITANOS -->
+    <!-- INICIO DE CONTACTANOS -->
+    <div class="col-md-4 mt-4 mt-sm-0">
+      <h2>Contactanos</h2>
+      <form class="row g-3" action="/" method="post">
+        <div class=" col-md-6">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" name="nombre">
+        </div>
+        <!-- <div> -->
+        <div class="col-md-6">
+          <label for="apellido" class="form-label">Apellido</label>
+          <input type="text" class="form-control" id="apellido" name="apellido">
+        </div>
+        <div class="col-12">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="email@email.com" name="email"></input>
+        </div>
+        <div class="col-12">
+          <label for="tel" class="form-label">Tel</label>
+          <input type="text" class="form-control" id="tel" placeholder="..." name="tel">
+        </div>
+        <div class="col-12">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensaje" rows="3" name="mensaje"></textarea>
+        </div>
+        <div class="col-12 d-grid mt-2">
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </div>
+        <!-- </div> -->
+      </form>
+      {{message}}
+    </div>
+  </div>
+</div>
+<!-- </div> -->
+<!-- FIN DE CONTACTANOS -->
+
+
+
+<!-- INICIO DE PIE -->
+<footer>
+  <p class="text-center">Diseñado por Paula Roa</p>
+</footer>
+<!-- FIN DE PIE -->

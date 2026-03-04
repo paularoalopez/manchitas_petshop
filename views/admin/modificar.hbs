@@ -1,0 +1,50 @@
+<div class="container" style="margin: 100px auto;">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <h4 class="mb-4 text-center">Modificar Producto</h4>
+
+            <form action="/admin/productos/modificar" method="post" enctype="multipart/form-data">
+
+                <input type="hidden" name="id" value="{{producto.id}}">
+                <input type="hidden" name="img_original" value="{{producto.img_id}}">
+                {{!-- INCIO TITULO --}}
+                <div class="mb-3">
+                    <label class="form-label">Título</label>
+                    <input type="text" class="form-control" name="titulo" value="{{producto.titulo}}">
+                </div>
+                {{!-- FIN TITULO --}}
+                {{!-- INICIO DESCRIPCION --}}
+                <div class="mb-3">
+                    <label class="form-label">Descripción</label>
+                    <textarea class="form-control" name="descripcion">{{producto.descripcion}}</textarea>
+                </div>
+                {{!-- FIN DESCRIPCION --}}
+                {{!-- INICIO PRECIO --}}
+                <div class="mb-3">
+                    <label class="form-label">Precio</label>
+                    <input type="number" class="form-control" name="precio" value="{{producto.precio}}">
+                </div>
+                {{!-- FIN PRECIO --}}
+                {{!-- INICIO DESTACADO --}}
+                {{!-- <div class="mb-3"> --}}
+                    <label>
+                        <input type="checkbox" name="destacado" value="1" {{#if producto.destacado}}checked{{/if}}>
+                        Producto destacado
+                    </label>
+                    {{!-- <input type="number" class="form-control" name="destacado" value="{{producto.destacado}}"> --}}
+                {{!-- </div> --}}
+                {{!-- FIN DESTACADO --}}
+                {{!-- IMAGEN --}}
+                <div class="mb-3">
+                    <label class="form-label">Imagen</label>
+                    <input type="file" name="imagen" class="form-control">
+                </div>
+                {{!-- FIN IMAGEN --}}
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary">Modificar</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>

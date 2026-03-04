@@ -1,0 +1,148 @@
+/* font-family: "Oswald", sans-serif;
+font-family: "Fontdiner Swanky", serif; */
+
+
+.navbar-brand {
+    font-family: 'Fontdiner Swanky', sans-serif !important;
+}
+
+.hero {
+    background: url("../images/hero.jpg") no-repeat center center;
+    background-size: cover;
+    height: 0.5vh;
+    min-height: 700px;
+    color: whitesmoke;
+}
+
+body{
+  font-family: "Oswald", sans-serif;
+}
+
+
+#productosCarrusel {
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-img-top {
+  height: 160px;
+  object-fit: cover;
+}
+
+#productosCarrusel .carousel-control-prev,
+#productosCarrusel .carousel-control-next{
+  width: 6%;
+}
+
+#productosCarrusel .carousel-control-prev-icon,
+#productosCarrusel .carousel-control-next-icon{
+  filter: invert(1); /* flechas blancas sobre fondo claro */
+}
+
+.novedad-btn{
+  width: 100%;
+  border: 0;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.novedad-btn img{
+  width: 90px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.novedad-btn span{
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.novedad-btn{
+  width: 100%;
+  border: 0;
+  background: #f3f3f3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.novedad-btn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,.12);
+}
+
+.mapa iframe{
+    width: 100%;
+    aspect-ratio: 1.1;
+}
+
+#consejos ul{
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.scroll_section{
+    scroll-margin-top: 60px;
+}
+
+.card-img-top{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#productosCarrusel{
+  margin-bottom: 80px;
+}
+
+#destacados{
+  background-color: #f8f9fa;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.card{
+  border-radius: 15px;
+}
+.card img{
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card{
+  transition: all 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-box{
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card {
+border-radius: 12px;
+}
+
+footer{
+    background-color: aquamarine;
+}
